@@ -1,0 +1,6 @@
+.env
+uploads/
+__pycache__/
+.playwright/
+.claude/settings.local.json
+.vscode/

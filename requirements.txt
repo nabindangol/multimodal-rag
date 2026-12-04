@@ -1,0 +1,6 @@
+google-genai>=3.7
+supabase>=2.34
+streamlit>=1.68
+pypdf>=7.2
+python-dotenv>=1.2
+imageio-ffmpeg>=0.6   # bundled ffmpeg for splitting long audio/video
